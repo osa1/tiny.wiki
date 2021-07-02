@@ -33,6 +33,44 @@ Here are the available keys that you can set or override:
 * Ctrl + character, ex. `ctrl_a`
 * Ctrl + arrow, ex. `ctrl_up`
 
+## Key Actions
+Here are a list of the available `KeyActions`:
+* `cancel`
+* `disable`
+* `exit`
+
+* `run_editor`
+
+* `tab_next`
+* `tab_prev`
+* `tab_move_left`
+* `tab_move_right`
+* `tab_goto: [char]`
+
+* `messages_page_up`
+* `messages_page_down`
+* `messages_scroll_up`
+* `messages_scroll_down`
+* `messages_scroll_top`
+* `messages_scroll_bottom`
+
+* `input: [char]`
+* `input_autocomplete`
+* `input_next_entry`
+* `input_prev_entry`
+* `input_send`
+* `input_delete_prev_char`
+* `input_delete_next_char`
+* `input_delete_to_start`
+* `input_delete_to_end`
+* `input_delete_prev_word`
+* `input_move_curs_end`
+* `input_move_curs_start`
+* `input_move_curs_left`
+* `input_move_curs_right`
+* `input_move_word_left`
+* `input_move_word_right`
+
 ## Advanced Mappings
 If you are using a non-US keyboard, such as AZERTY, you may rebind the tab control keys as follows:
 ```
@@ -66,3 +104,4 @@ keymap:
 ```
 This will map the `q` key to `p`, so when you hit `q` it will input a `p` in the text field. 
 
+[Code reference](https://github.com/osa1/tiny/blob/master/crates/libtiny_tui/src/key_map.rs)
