@@ -53,6 +53,7 @@ Here are a list of the available `KeyActions`:
 | `messages_scroll_top` | scroll to the top of the current tab's messages |
 | `messages_scroll_bottom` | scroll to the bottom of the current tab's messages |
 | `input: [char]` | input a character |
+| `command: [string]` | pass a command (called `run_command` before)
 | `input_autocomplete` | trigger nickname auto|completion |
 | `input_next_entry`| go to the next history entry or next nick if in auto|completion mode |
 | `input_prev_entry` | go to the previous history entry or next nick if in auto|completion mode |
